@@ -1,0 +1,55 @@
+/*
+* CSS file for styling gallery related
+* elements.
+*/
+
+/*
+* Gallery Box
+*/
+
+/* Image Thumbnails*/
+.image-row {
+    display: flex;
+}
+
+.thumb-images {
+    margin: 10px;
+    width: 75%;
+    height: 80%;
+    cursor: pointer;
+}
+
+.image-resize {
+    width: 80%;
+}
+
+/* Image modal */
+
+.modal {
+    display:none;
+    position:fixed;
+    z-index: 1;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width:100%;
+    height:100%;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 30%;
+    max-height: 90%;
+}
+
+.close {
+    position: absolute;
+    cursor: pointer;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+}
