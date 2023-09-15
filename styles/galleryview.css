@@ -13,6 +13,7 @@
 }
 
 .thumb-images {
+    box-sizing: border-box;
     margin: 10px;
     width: 75%;
     height: 80%;
