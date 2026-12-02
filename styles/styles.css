@@ -4,7 +4,6 @@
 
 html, body {
     margin: auto;
-    min-height: 1000px;
     width: 100%;
     background: black;
     display: block;
@@ -20,6 +19,10 @@ p, h1, h2, h3, a, ul, h4 {
     text-shadow: 2px 2px black;
 }
 
+a {
+    text-decoration: none;
+}
+
 footer {
     text-align: center;
     width:100%;
@@ -27,12 +30,23 @@ footer {
 
 .footer-wrap {
     display: flex;
-    background-image: linear-gradient(rgba(90,16,63,0), rgba(159,0,70,0.5)); 
+    background-image: linear-gradient(rgba(90,16,63,0), rgba(0, 0, 0, 0.546)); 
     width:100%;
     height: 100%;
     justify-content: center;
     align-items: center;
-    
+}
+
+.footer-wrap p {
+    color: #ff00d4;
+}
+
+.scroll-up {
+    color:#2AEA00;
+    text-decoration: none;
+}
+.scroll-up:hover {
+    color:#ff8c00;
 }
 
 img {
@@ -42,7 +56,7 @@ img {
 /**
 * Navigation Bar and body content
 **/
-.main {
+.flex {
     height: 100%;
     display: flex;
     justify-content: flex-start;
@@ -54,13 +68,22 @@ img {
     height: 100%;
 }
 
+.update-box>ul a {
+    text-decoration: underline;
+}
+
 .paragraph-box {
     display: block;
-    margin: 15px;
+    margin: 45px 80px 45px 80px;
     padding: 20px;
-    background-image: linear-gradient(rgba(90,16,63,0.0), rgba(159,0,70,0.6));
-    border: 5px rgb(234, 255, 0);
+    background-image: linear-gradient(rgba(90,16,63,0.0), rgba(0, 0, 0, 0.546));
+    border: 5px #ff8c00;
     border-style:ridge;
+    box-shadow: 1px 5px 10px #000000;
+}
+
+.paragraph-box p {
+    padding: 0px 30px 0px 30px;
 }
 
 .text-wrapper {
@@ -69,14 +92,24 @@ img {
 
 #main-navbar {
     background: black;
-    width: 20%;
-    padding: 5px;
+    width: 600px;
+}
+
+.navbar-spacing {
+    padding: 5px 5px 5px 10px;
+}
+
+#main-navbar>p {
+    padding: 10px 5px 10px 15px;
 }
 
 #body-content {
-    margin-left: 10px;
-    width: 85%;
-    margin-bottom: 1350px;
+    margin: 0px 5px 0px 5px;
+    margin-bottom: 100px;
+}
+
+.body-content-spacing {
+    padding-left: 25px;
 }
 
 /**
@@ -103,11 +136,6 @@ li {
 * Link styles
 */
 
-#home-title {
-    color: rgb(255, 0, 212);
-    text-decoration: none;
-}
-
 .log-links {
     color:#2AEA00;
     font-weight: bold;
@@ -115,7 +143,7 @@ li {
 }
 
 .nav-links:link {
-    color: rgb(255, 0, 212);
+    color: #ff8c00;
     text-decoration: none;
 }
 
@@ -126,9 +154,10 @@ li {
 
 /* Mouse Over */
 .nav-links:hover {
-    color: rgb(255, 255, 0);
+    color: rgb(255, 140, 0);
     font-size: large;
     font-style: oblique;
+    font-weight: bolder;
 }
 
 /**
@@ -175,7 +204,8 @@ li {
 .stamp-table {
     width: 80%;
     margin-left: 27px;
-    border: #2AEA00 1px none;
+    margin-bottom: 10px;
+    border: #2AEA00 2px ridge;
 }
 
 tr, td {

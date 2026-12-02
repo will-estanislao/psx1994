@@ -1,0 +1,5 @@
+# Untracked files
+images/gallery-images/*
+screens
+web_asset
+pages/templates.html
