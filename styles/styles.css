@@ -99,6 +99,10 @@ img {
     padding: 10px 5px 10px 15px;
 }
 
+#home-title {
+    padding: 5px;
+}
+
 #body-content {
     margin: 0px 5px 0px 5px;
     margin-bottom: 100px;
@@ -134,7 +138,7 @@ li {
 */
 
 .log-links {
-    color:#2AEA00;
+    color: #ff8c00;
     font-weight: bold;
     text-decoration: underline;
 }
